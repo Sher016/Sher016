@@ -12,7 +12,7 @@ Soy **Bioingeniera y Desarrolladora**, apasionada por crear soluciones que integ
   Implementación de un flujo de **Retrieval-Augmented Generation** para responder preguntas con modelos de lenguaje.      
 
 - [gato](https://github.com/Sher016/gato)  
-  Proyecto con notebooks de procesamiento de imágenes médicass (Resonancia magnetica cerebral).  
+  Diferentes Proyectos con notebooks de procesamiento de imágenes médicass (Resonancia magnetica cerebral).  
 
 - [Neural-Network-Based-Brain-Activity-Analysis](https://github.com/Sher016/Neural-Network-Based-Brain-Activity-Analysis)  
   Análisis avanzado de actividad cerebral con redes neuronales aplicado a señales EEG, buscando identificar patrones sutiles y diferencias entre grupos de estudio.  
