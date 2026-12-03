@@ -32,6 +32,12 @@ Soy **Ingeniera Bioingeniera y Desarrolladora**, apasionada por crear soluciones
 
 ## 🚀 Experiencia
 
+- **Automatización de software y QA**  
+  Automatización de pruebas funcionales, de API y de rendimiento con **Selenium, Cucumber, Karate y k6**, escritura de escenarios **BDD/Gherkin** y definición de estrategias de testing en sectores de banca, e-commerce y ERP.  
+
+- **Freelance y startups fintech**  
+  Experiencia como **freelancer** y en **startups fintech**, desarrollando y probando productos digitales en entornos ágiles y de ritmo rápido.  
+
 - **Aplicaciones web y móviles**  
   Desarrollo con **React, React Native, Retool y Webflow**, incluyendo integraciones nativas en iOS/Android.  
 
@@ -45,7 +51,7 @@ Soy **Ingeniera Bioingeniera y Desarrolladora**, apasionada por crear soluciones
   Clasificación de patologías neurológicas, segmentación de imágenes con **MONAI** y detección de Parkinson a partir de datasets médicos.  
 
 - **Colaboración académica**  
-  Integrante de semillero de investigación en neurociencias y monitora de instrumentación en la Facultad de ingenieria.  
+  Integrante de semillero de investigación en neurociencias y monitora de instrumentación en la Facultad de Ingeniería.  
 
 ---
 
@@ -57,18 +63,18 @@ Soy **Ingeniera Bioingeniera y Desarrolladora**, apasionada por crear soluciones
 
 ## 🛠️ Tecnologías  
 
+- **Testing/QA:** Playwright, Cucumber, Karate, k6, BDD/Gherkin  
 - **Frontend:** React (TypeScript, JavaScript), Webflow, Retool  
 - **Backend:** Node.js, Express, Flask (Python), LangChain, Docker  
 - **Mobile:** React Native, iOS/Android  
-- **IA/ML:** MONAI, Transfer Learning, LLMs, RAG  
+- **IA/ML:** MONAI, Machine learning, Deep Learning
 - **Cloud:** AWS  
-- **Otros:** Data pipelines, automatización, dashboards  
-
+- **Otros:** Data pipelines, automatización, dashboards
 ---
 
 ## 🌱 Intereses  
 
-- IA aplicada a salud y automatización de procesos  
+- IA aplicada y automatización de procesos  
 - Desarrollo de experiencias digitales centradas en el usuario  
 
 ---
