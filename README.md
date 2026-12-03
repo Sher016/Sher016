@@ -57,7 +57,7 @@ Soy **Bioingeniera y Desarrolladora**, apasionada por crear soluciones que integ
 
 ## 🎓 Formación  
 
-**Bioingeniería – Universidad de Antioquia (2019–2025)**  
+**Bioingeniería – Universidad de Antioquia**  
 
 ---
 
